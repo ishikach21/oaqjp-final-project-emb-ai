@@ -162,7 +162,7 @@ Through this project, I gained practical experience in:
 **Ishika Chaudhary**
 
 - GitHub: https://github.com/ishikach21
-- LinkedIn: https://linkedin.com/in/chaudhary-ishika
+- LinkedIn: (https://www.linkedin.com/in/chaudhary-ishika/)
 
 ---
 
